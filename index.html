@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Greenwood Library</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: '#244638',
+                        cream: '#F7F5EF',
+                        sage: '#DDE7DC'
+                    },
+                    animation: {
+                        'fade-up': 'fadeUp 0.8s ease-out both',
+                        'float': 'float 4s ease-in-out infinite'
+                    },
+                    keyframes: {
+                        fadeUp: {
+                            '0%': {
+                                opacity: '0',
+                                transform: 'translateY(25px)'
+                            },
+                            '100%': {
+                                opacity: '1',
+                                transform: 'translateY(0)'
+                            }
+                        },
+                        float: {
+                            '0%, 100%': {
+                                transform: 'translateY(0)'
+                            },
+                            '50%': {
+                                transform: 'translateY(-10px)'
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-cream text-gray-800 overflow-x-hidden overflow-y-auto">
+<!-- NAVIGATION BAR -->
+    <nav class="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+
+            <a href="#" class="text-2xl font-bold tracking-tight text-forest">
+                Greenwood
+                <span class="text-xs font-normal bg-sage px-2 py-1 rounded-full">
+                    Open Sat
+                </span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm">
+                <a href="#sections" class="hover:text-green-700 transition">Sections</a>
+                <a href="#gallery" class="hover:text-green-700 transition">Gallery</a>
+                <a href="#membership" class="hover:text-green-700 transition">Membership</a>
+                <a href="#events" class="hover:text-green-700 transition">Events</a>
+            </div>
+
+            <a href="#contact"
+               class="bg-forest text-white px-6 py-3 rounded-full text-sm hover:bg-white hover:text-forest border border-forest transition">
+                Visit Us →
+            </a>
+
+        </div>
+    </nav>
+    <!-- HERO SECTION -->
+    <section class="max-w-7xl mx-auto px-6 py-20">
+
+        <div class="animate-fade-up">
+            <p class="text-sm uppercase tracking-[4px] text-green-800 mb-6">
+                Welcome to Greenwood Public Library
+            </p>
+
+            <h1 class="text-5xl md:text-7xl font-light leading-tight text-gray-900">
+                A place to <span class="italic text-forest">discover</span>,
+                <br>
+                learn & grow.
+            </h1>
+
+            <p class="text-gray-600 max-w-xl mt-8 leading-8">
+                Discover a world of knowledge, creativity and community.
+                Your next great story begins here.
+            </p>
+
+            <div class="flex flex-wrap gap-4 mt-8">
+                <a href="#sections"
+                   class="bg-forest text-white px-8 py-4 rounded-full hover:bg-green-900 transition">
+                    Explore Collection →
+                </a>
+
+                <a href="#membership"
+                   class="border border-forest text-forest px-8 py-4 rounded-full hover:bg-forest hover:text-white transition">
+                    Join Free
+                </a>
+            </div>
+        </div>
+
+        <div class="mt-14 overflow-hidden rounded-2xl group">
+            <img
+                src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1600"
+                alt="Greenwood Library Interior"
+                class="w-full h-[300px] md:h-[520px] object-cover transition duration-700 group-hover:scale-105">
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mt-12 border-t border-gray-300 pt-8">
+
+            <div>
+                <h3 class="text-3xl font-semibold text-forest">12,000+</h3>
+                <p class="text-gray-500 mt-2">Books</p>
+            </div>
+
+            <div>
+                <h3 class="text-3xl font-semibold text-forest">40+</h3>
+                <p class="text-gray-500 mt-2">Years</p>
+            </div>
+
+            <div>
+                <h3 class="text-3xl font-semibold text-forest">Free</h3>
+                <p class="text-gray-500 mt-2">Wi-Fi</p>
+            </div>
+
+            <div>
+                <h3 class="text-3xl font-semibold text-forest">6</h3>
+                <p class="text-gray-500 mt-2">Sections</p>
+            </div>
+
+        </div>
+    </section>
+    <!-- LIBRARY SECTIONS -->
+    <section id="sections" class="max-w-7xl mx-auto px-6 py-20">
+
+        <div class="mb-12">
+            <p class="text-sm uppercase tracking-[4px] text-green-800 mb-4">
+                Explore our library
+            </p>
+            <h2 class="text-4xl md:text-5xl font-light">
+                Find your <span class="italic text-forest">corner.</span>
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <div class="group bg-white p-8 rounded-2xl hover:bg-emerald-50 transition duration-500">
+                <span class="text-4xl">📚</span>
+                <h3 class="text-2xl font-semibold mt-6 group-hover:text-emerald-800 transition">Fiction</h3>
+                <p class="text-gray-500 mt-3">Explore stories, novels and timeless classics.</p>
+                <p class="text-sm mt-6 text-green-800">Explore Collection →</p>
+            </div>
+
+            <div class="group bg-white p-8 rounded-2xl hover:bg-amber-50 transition duration-500">
+                <span class="text-4xl">🧸</span>
+                <h3 class="text-2xl font-semibold mt-6 group-hover:text-amber-800 transition">Children's</h3>
+                <p class="text-gray-500 mt-3">A wonderful world of imagination for young minds.</p>
+                <p class="text-sm mt-6 text-green-800">Explore Collection →</p>
+            </div>
+
+            <div class="group bg-white p-8 rounded-2xl hover:bg-sky-50 transition duration-500">
+                <span class="text-4xl">🔬</span>
+                <h3 class="text-2xl font-semibold mt-6 group-hover:text-sky-800 transition">Science</h3>
+                <p class="text-gray-500 mt-3">Discover science, research and new ideas.</p>
+                <p class="text-sm mt-6 text-green-800">Explore Collection →</p>
+            </div>
+
+            <div class="group bg-white p-8 rounded-2xl hover:bg-rose-50 transition duration-500">
+                <span class="text-4xl">🏛️</span>
+                <h3 class="text-2xl font-semibold mt-6 group-hover:text-rose-800 transition">History</h3>
+                <p class="text-gray-500 mt-3">Travel through time with historical knowledge.</p>
+                <p class="text-sm mt-6 text-green-800">Explore Collection →</p>
+            </div>
+
+            <div class="group bg-white p-8 rounded-2xl hover:bg-violet-50 transition duration-500">
+                <span class="text-4xl">💻</span>
+                <h3 class="text-2xl font-semibold mt-6 group-hover:text-violet-800 transition">Technology</h3>
+                <p class="text-gray-500 mt-3">Learn about technology and innovation.</p>
+                <p class="text-sm mt-6 text-green-800">Explore Collection →</p>
+            </div>
+
+            <div class="group bg-white p-8 rounded-2xl hover:bg-zinc-100 transition duration-500">
+                <span class="text-4xl">🎨</span>
+                <h3 class="text-2xl font-semibold mt-6 group-hover:text-zinc-800 transition">Arts & Culture</h3>
+                <p class="text-gray-500 mt-3">Celebrate creativity, art and culture.</p>
+                <p class="text-sm mt-6 text-green-800">Explore Collection →</p>
+            </div>
+
+        </div>
+    </section>
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="max-w-7xl mx-auto px-6 py-20">
+
+        <div class="mb-12">
+            <p class="text-sm uppercase tracking-[4px] text-green-800 mb-4">
+                Inside Greenwood
+            </p>
+
+            <h2 class="text-4xl md:text-5xl font-light">
+                Spaces to <span class="italic text-forest">inspire.</span>
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <div class="group overflow-hidden rounded-2xl relative">
+                <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=900"
+                     class="w-full h-72 md:h-96 object-cover group-hover:scale-105 transition duration-700"
+                     alt="Library Reading Area">
+
+                <div class="absolute bottom-5 left-5 text-white">
+                    <h3 class="text-2xl font-semibold">Reading Hall</h3>
+                    <span class="text-sm bg-white/20 px-3 py-1 rounded-full">Ground Floor</span>
+                </div>
+            </div>
+
+            <div class="group overflow-hidden rounded-2xl relative">
+                <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=900"
+                     class="w-full h-72 md:h-96 object-cover group-hover:scale-105 transition duration-700"
+                     alt="Library Bookshelves">
+
+                <div class="absolute bottom-5 left-5 text-white">
+                    <h3 class="text-2xl font-semibold">Book Collection</h3>
+                    <span class="text-sm bg-white/20 px-3 py-1 rounded-full">First Floor</span>
+                </div>
+            </div>
+
+            <div class="group overflow-hidden rounded-2xl relative">
+                <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=900"
+                     class="w-full h-72 md:h-96 object-cover group-hover:scale-105 transition duration-700"
+                     alt="Library Study Space">
+
+                <div class="absolute bottom-5 left-5 text-white">
+                    <h3 class="text-2xl font-semibold">Study Space</h3>
+                    <span class="text-sm bg-white/20 px-3 py-1 rounded-full">Second Floor</span>
+                </div>
+            </div>
+
+            <div class="group overflow-hidden rounded-2xl relative">
+                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=900"
+                     class="w-full h-72 md:h-96 object-cover group-hover:scale-105 transition duration-700"
+                     alt="Learning Space">
+
+                <div class="absolute bottom-5 left-5 text-white">
+                    <h3 class="text-2xl font-semibold">Learning Corner</h3>
+                    <span class="text-sm bg-white/20 px-3 py-1 rounded-full">Third Floor</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- VALUES BENTO GRID -->
+    <section class="max-w-7xl mx-auto px-6 py-20">
+
+        <div class="mb-12">
+            <p class="text-sm uppercase tracking-[4px] text-green-800 mb-4">
+                What makes us special
+            </p>
+
+            <h2 class="text-4xl md:text-5xl font-light">
+                More than just <span class="italic text-forest">books.</span>
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+
+            <div class="md:col-span-2 bg-forest text-white p-10 rounded-3xl min-h-64 flex flex-col justify-between">
+                <span class="text-4xl">🌍</span>
+                <div>
+                    <h3 class="text-3xl font-semibold">Knowledge for Everyone</h3>
+                    <p class="text-white/70 mt-3 max-w-lg">
+                        We believe knowledge should be accessible to everyone,
+                        everywhere and at every stage of life.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-sage p-10 rounded-3xl min-h-64 flex flex-col justify-between">
+                <span class="text-4xl">🤝</span>
+                <div>
+                    <h3 class="text-2xl font-semibold text-forest">Community First</h3>
+                    <p class="text-gray-600 mt-3">
+                        A welcoming space where people connect and grow together.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white p-10 rounded-3xl min-h-64 flex flex-col justify-between">
+                <span class="text-4xl">💻</span>
+                <div>
+                    <h3 class="text-2xl font-semibold text-forest">Digital Learning</h3>
+                    <p class="text-gray-500 mt-3">
+                        Modern technology and digital resources for everyone.
+                    </p>
+                </div>
+            </div>
+
+            <div class="md:col-span-2 bg-[#E9E5D9] p-10 rounded-3xl min-h-64 flex flex-col justify-between">
+                <span class="text-4xl">🌿</span>
+                <div>
+                    <h3 class="text-3xl font-semibold text-forest">Quiet Spaces</h3>
+                    <p class="text-gray-600 mt-3 max-w-lg">
+                        Peaceful reading and study areas designed to inspire
+                        concentration, creativity and curiosity.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- ABOUT SECTION -->
+    <section id="about" class="max-w-7xl mx-auto px-6 py-20">
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+            <div class="overflow-hidden rounded-3xl">
+                <img
+                    src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1000"
+                    alt="Greenwood Library"
+                    class="w-full h-[350px] md:h-[550px] object-cover hover:scale-105 transition duration-700">
+            </div>
+
+            <div>
+                <p class="text-sm uppercase tracking-[4px] text-green-800 mb-5">
+                    Our Story
+                </p>
+
+                <h2 class="text-4xl md:text-5xl font-light leading-tight">
+                    A community built on
+                    <span class="italic text-forest">curiosity.</span>
+                </h2>
+
+                <p class="text-gray-600 leading-8 mt-8">
+                    Greenwood Public Library is more than a place to borrow books.
+                    It is a welcoming community space where people come together
+                    to learn, discover and share ideas.
+                </p>
+
+                <p class="text-gray-600 leading-8 mt-5">
+                    From our extensive book collection to digital learning
+                    resources and community events, we are here to inspire
+                    every generation.
+                </p>
+
+                <div class="grid grid-cols-2 gap-6 mt-10">
+
+                    <div>
+                        <h3 class="text-3xl font-semibold text-forest">1985</h3>
+                        <p class="text-gray-500 mt-2">Established</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-semibold text-forest">12K+</h3>
+                        <p class="text-gray-500 mt-2">Books Available</p>
+                    </div>
+
+                </div>
+
+                <a href="#contact"
+                   class="inline-block mt-10 bg-forest text-white px-8 py-4 rounded-full hover:bg-green-900 transition">
+                    Get in Touch →
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+    <!-- MEMBERSHIP SECTION -->
+    <section id="membership" class="bg-sage py-20">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="text-center mb-14">
+                <p class="text-sm uppercase tracking-[4px] text-green-800 mb-4">
+                    Become a Member
+                </p>
+
+                <h2 class="text-4xl md:text-5xl font-light">
+                    Find your <span class="italic text-forest">membership.</span>
+                </h2>
+
+                <p class="text-gray-600 mt-5">
+                    Choose a plan and become part of our reading community.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+
+                <!-- BASIC -->
+                <div class="bg-white p-9 rounded-3xl">
+                    <h3 class="text-2xl font-semibold text-forest">Basic</h3>
+                    <p class="text-gray-500 mt-3">For individual readers</p>
+
+                    <h2 class="text-4xl font-bold mt-8">Free</h2>
+
+                    <ul class="space-y-4 mt-8 text-gray-600">
+                        <li>✓ Access to library</li>
+                        <li>✓ Borrow 2 books</li>
+                        <li>✓ Reading spaces</li>
+                        <li>✓ Free Wi-Fi</li>
+                    </ul>
+
+                    <a href="#contact" class="block text-center mt-10 border border-forest text-forest py-4 rounded-full hover:bg-forest hover:text-white transition">
+                        Join Basic
+                    </a>
+                </div>
+
+                <!-- STUDENT -->
+                <div class="bg-forest text-white p-9 rounded-3xl md:-translate-y-4">
+                    <span class="bg-white text-forest text-xs px-4 py-2 rounded-full">
+                        Popular Choice
+                    </span>
+
+                    <h3 class="text-2xl font-semibold mt-6">Student</h3>
+                    <p class="text-white/70 mt-3">For students and learners</p>
+
+                    <h2 class="text-4xl font-bold mt-8">Free</h2>
+
+                    <ul class="space-y-4 mt-8 text-white/80">
+                        <li>✓ Access to library</li>
+                        <li>✓ Borrow 5 books</li>
+                        <li>✓ Digital resources</li>
+                        <li>✓ Study room access</li>
+                    </ul>
+
+                    <a href="#contact" class="block text-center mt-10 bg-white text-forest py-4 rounded-full hover:bg-sage transition">
+                        Join Student
+                    </a>
+                </div>
+
+                <!-- FAMILY -->
+                <div class="bg-white p-9 rounded-3xl">
+                    <h3 class="text-2xl font-semibold text-forest">Family</h3>
+                    <p class="text-gray-500 mt-3">For the whole family</p>
+
+                    <h2 class="text-4xl font-bold mt-8">Free</h2>
+
+                    <ul class="space-y-4 mt-8 text-gray-600">
+                        <li>✓ Family access</li>
+                        <li>✓ Borrow 10 books</li>
+                        <li>✓ Children's section</li>
+                        <li>✓ Family events</li>
+                    </ul>
+
+                    <a href="#contact" class="block text-center mt-10 border border-forest text-forest py-4 rounded-full hover:bg-forest hover:text-white transition">
+                        Join Family
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- TESTIMONIAL SECTION -->
+    <section class="max-w-7xl mx-auto px-6 py-24">
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <p class="text-sm uppercase tracking-[4px] text-green-800 mb-6">
+                Community Voices
+            </p>
+
+            <h2 class="text-4xl md:text-5xl font-light">
+                Stories from our
+                <span class="italic text-forest">community.</span>
+            </h2>
+
+            <div class="mt-12 bg-white rounded-3xl p-10 md:p-16 shadow-sm">
+
+                <div class="text-5xl text-forest">“</div>
+
+                <p class="text-xl md:text-2xl leading-relaxed text-gray-700 mt-5">
+                    Greenwood Library has become my favourite place
+                    to learn, read and spend quality time.
+                    The peaceful environment and friendly community
+                    make every visit special.
+                </p>
+
+                <div class="mt-10">
+                    <div class="w-14 h-14 mx-auto rounded-full bg-sage flex items-center justify-center text-2xl">
+                        👩
+                    </div>
+
+                    <h3 class="font-semibold text-forest mt-4">
+                        Sarah Johnson
+                    </h3>
+
+                    <p class="text-sm text-gray-500 mt-1">
+                        Library Member
+                    </p>
+                </div>
+
+                <div class="flex justify-center gap-2 mt-8">
+                    <span class="w-8 h-2 rounded-full bg-forest"></span>
+                    <span class="w-2 h-2 rounded-full bg-gray-300"></span>
+                    <span class="w-2 h-2 rounded-full bg-gray-300"></span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="bg-forest text-white py-20">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="mb-14">
+                <p class="text-sm uppercase tracking-[4px] text-sage mb-4">
+                    Get in Touch
+                </p>
+
+                <h2 class="text-4xl md:text-5xl font-light">
+                    We'd love to <span class="italic">hear from you.</span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+                <div class="space-y-8">
+
+                    <div>
+                        <h3 class="text-xl font-semibold">Visit Us</h3>
+                        <p class="text-white/70 mt-3">
+                            123 Greenwood Street,<br>
+                            New York, NY 10001
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-semibold">Opening Hours</h3>
+                        <p class="text-white/70 mt-3 leading-8">
+                            Monday – Friday: 9 AM – 8 PM<br>
+                            Saturday: 10 AM – 6 PM<br>
+                            Sunday: Closed
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-semibold">Contact</h3>
+                        <p class="text-white/70 mt-3">
+                            hello@greenwoodlibrary.com<br>
+                            +1 234 567 890
+                        </p>
+                    </div>
+
+                </div>
+
+                <form class="bg-white text-gray-800 p-8 rounded-3xl">
+
+                    <h3 class="text-2xl font-semibold text-forest mb-6">
+                        Send us a Message
+                    </h3>
+
+                    <label class="block text-sm mb-2">Your Name</label>
+                    <input type="text" placeholder="Enter your name"
+                        class="w-full border border-gray-300 rounded-xl px-4 py-3 mb-5 outline-none focus:border-green-700">
+
+                    <label class="block text-sm mb-2">Email Address</label>
+                    <input type="email" placeholder="Enter your email"
+                        class="w-full border border-gray-300 rounded-xl px-4 py-3 mb-5 outline-none focus:border-green-700">
+
+                    <label class="block text-sm mb-2">Message</label>
+                    <textarea rows="4" placeholder="Write your message"
+                        class="w-full border border-gray-300 rounded-xl px-4 py-3 mb-5 outline-none focus:border-green-700"></textarea>
+
+                    <button type="submit"
+                        class="w-full bg-forest text-white py-4 rounded-full hover:bg-green-900 transition">
+                        Send Message →
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+    </section>
+    <!-- EVENTS SECTION -->
+    <section id="events" class="max-w-7xl mx-auto px-6 py-20">
+
+        <div class="flex flex-wrap justify-between items-end gap-6 mb-12">
+
+            <div>
+                <p class="text-sm uppercase tracking-[4px] text-green-800 mb-4">
+                    What's Happening
+                </p>
+
+                <h2 class="text-4xl md:text-5xl font-light">
+                    Upcoming <span class="italic text-forest">events.</span>
+                </h2>
+            </div>
+
+            <p class="text-gray-500 max-w-sm">
+                Join our community activities, workshops and reading events.
+            </p>
+
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <!-- EVENT 1 -->
+            <div class="bg-white rounded-2xl overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600"
+                    alt="Creative Writing Workshop"
+                    class="w-full h-52 object-cover group-hover:scale-105 transition duration-500">
+
+                <div class="p-6">
+                    <p class="text-sm text-green-800 font-semibold">JAN 12, 2027</p>
+                    <h3 class="text-xl font-semibold mt-3">Creative Writing</h3>
+                    <p class="text-gray-500 text-sm mt-3">Learn storytelling and creative writing skills.</p>
+                </div>
+            </div>
+
+            <!-- EVENT 2 -->
+            <div class="bg-white rounded-2xl overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=600"
+                    alt="Book Reading Club"
+                    class="w-full h-52 object-cover group-hover:scale-105 transition duration-500">
+
+                <div class="p-6">
+                    <p class="text-sm text-green-800 font-semibold">JAN 18, 2027</p>
+                    <h3 class="text-xl font-semibold mt-3">Book Reading Club</h3>
+                    <p class="text-gray-500 text-sm mt-3">Share your favourite books with readers.</p>
+                </div>
+            </div>
+
+            <!-- EVENT 3 -->
+            <div class="bg-white rounded-2xl overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600"
+                    alt="Digital Learning"
+                    class="w-full h-52 object-cover group-hover:scale-105 transition duration-500">
+
+                <div class="p-6">
+                    <p class="text-sm text-green-800 font-semibold">JAN 22, 2027</p>
+                    <h3 class="text-xl font-semibold mt-3">Digital Learning</h3>
+                    <p class="text-gray-500 text-sm mt-3">Discover useful digital learning tools.</p>
+                </div>
+            </div>
+
+            <!-- EVENT 4 -->
+            <div class="bg-white rounded-2xl overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=600"
+                    alt="Community Gathering"
+                    class="w-full h-52 object-cover group-hover:scale-105 transition duration-500">
+
+                <div class="p-6">
+                    <p class="text-sm text-green-800 font-semibold">JAN 28, 2027</p>
+                    <h3 class="text-xl font-semibold mt-3">Community Day</h3>
+                    <p class="text-gray-500 text-sm mt-3">Meet new people and celebrate learning.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- FOOTER SECTION -->
+    <footer class="bg-[#172F25] text-white pt-16 pb-8">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 pb-12">
+
+                <div>
+                    <h2 class="text-3xl font-bold">Greenwood.</h2>
+
+                    <p class="text-white/60 mt-5 leading-7 max-w-sm">
+                        A place to discover, learn and grow.
+                        Bringing knowledge and community together.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-5">Quick Links</h3>
+
+                    <ul class="space-y-3 text-white/60">
+                        <li><a href="#sections" class="hover:text-white transition">Sections</a></li>
+                        <li><a href="#gallery" class="hover:text-white transition">Gallery</a></li>
+                        <li><a href="#about" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="#membership" class="hover:text-white transition">Membership</a></li>
+                        <li><a href="#events" class="hover:text-white transition">Events</a></li>
+                        <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-5">Stay Connected</h3>
+
+                    <p class="text-white/60 leading-7">
+                        Join our reading community and stay updated
+                        with library news and events.
+                    </p>
+
+                    <a href="#contact"
+                       class="inline-block mt-6 bg-white text-forest px-7 py-3 rounded-full hover:bg-sage transition">
+                        Contact Us →
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="border-t border-white/20 pt-7 flex flex-col md:flex-row justify-between gap-4 text-sm text-white/50">
+
+                <p>© 2026 Greenwood Public Library. All rights reserved.</p>
+
+                <p>Made with care for the community 🌿</p>
+
+            </div>
+
+        </div>
+    </footer>
+</body>
+</html>
